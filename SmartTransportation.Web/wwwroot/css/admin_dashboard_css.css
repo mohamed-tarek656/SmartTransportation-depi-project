@@ -1,0 +1,149 @@
+.admin-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.admin-header {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: white;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+    .admin-header h1 {
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .admin-header p {
+        opacity: 0.9;
+        font-size: 15px;
+    }
+
+.content-tabs {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.tab-content {
+    padding: 24px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .data-table th {
+        background: var(--gray-50);
+        padding: 12px;
+        text-align: left;
+        font-weight: 600;
+        color: var(--gray-700);
+        border-bottom: 2px solid var(--gray-200);
+    }
+
+    .data-table td {
+        padding: 12px;
+        border-bottom: 1px solid var(--gray-200);
+    }
+
+    .data-table tr:hover {
+        background: var(--gray-50);
+    }
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-icon {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-edit {
+    background: #3b82f6;
+    color: white;
+}
+
+.btn-delete {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-view {
+    background: var(--gray-200);
+    color: var(--gray-700);
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-active {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-inactive {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* Nested Vehicles Section */
+tr[id^="vehicles-"] {
+    display: none;
+}
+
+    tr[id^="vehicles-"] td > div {
+        background: var(--gray-50);
+        border-radius: 12px;
+        padding: 24px;
+        margin: 8px 12px;
+    }
+
+    tr[id^="vehicles-"] h6 {
+        color: var(--gray-700);
+        font-weight: 600;
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    tr[id^="vehicles-"] table thead th {
+        background: #e5e7eb;
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    tr[id^="vehicles-"] table tbody td {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+@media (max-width: 768px) {
+    .admin-container {
+        padding: 16px;
+    }
+}
